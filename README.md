@@ -10,19 +10,19 @@
 
 ### 投票主题与选项
 
-![投票主题与选项](docs/1.png)
+![投票主题与选项](docs/topics.png)
 
 ### 各选项得票占比
 
-![各选项得票占比](docs/2.png)
+![各选项得票占比](docs/results.png)
 
 ### 后台票数统计
 
-![后台票数统计](docs/3.png)
+![后台票数统计](docs/statistics.png)
 
 ### 管理端登录
 
-![管理端登录](docs/4.png)
+![管理端登录](docs/admin-login.png)
 
 ## 初始化数据库
 
